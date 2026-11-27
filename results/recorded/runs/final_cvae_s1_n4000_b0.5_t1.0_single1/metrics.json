@@ -1,0 +1,22 @@
+{
+  "head": "cvae",
+  "seed": 1,
+  "beta": 0.5,
+  "temperature": 1.0,
+  "single": true,
+  "steps": 4000,
+  "selected_step": 4000,
+  "validation": {
+    "energy_score": 0.014128211885690689,
+    "valid": 1.0,
+    "both_modes": 0.0,
+    "endpoint": 0.0052599115297198296
+  },
+  "seconds": 73.07880306243896,
+  "test": {
+    "energy_score": 0.014268194325268269,
+    "valid": 1.0,
+    "both_modes": 0.0,
+    "endpoint": 0.005327622944066087
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "head": "gmm",
+  "seed": 1,
+  "beta": 0.01,
+  "temperature": 1.0,
+  "single": true,
+  "steps": 4000,
+  "selected_step": 3000,
+  "validation": {
+    "energy_score": 0.036861270666122437,
+    "valid": 1.0,
+    "both_modes": 0.0,
+    "endpoint": 0.0196567140519619
+  },
+  "seconds": 70.02281069755554,
+  "test": {
+    "energy_score": 0.036548443138599396,
+    "valid": 0.99951171875,
+    "both_modes": 0.0,
+    "endpoint": 0.01953329613710321
+  }
+}

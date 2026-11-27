@@ -1,0 +1,36 @@
+{
+  "head": "cvae",
+  "seed": 1,
+  "config": {
+    "head": "cvae",
+    "seed": 0,
+    "beta": 0.5,
+    "temperature": 1.0,
+    "single": false,
+    "steps": 4000,
+    "selected_step": 4000,
+    "validation": {
+      "energy_score": 0.5453140735626221,
+      "valid": 0.9794921875,
+      "both_modes": 1.0,
+      "endpoint": 0.01012666616588831
+    },
+    "seconds": 69.28372478485107
+  },
+  "steps": 4000,
+  "seconds": 89.90283298492432,
+  "validation": 1.0,
+  "test_noise_0.0": {
+    "success": 1.0,
+    "collision": 0.0,
+    "timeout": 0.0,
+    "path_length": 0.9777173379535158
+  },
+  "test_noise_0.01": {
+    "success": 1.0,
+    "collision": 0.0,
+    "timeout": 0.0,
+    "path_length": 0.9917943436128307
+  },
+  "selected_step": 2000
+}

@@ -1,0 +1,22 @@
+{
+  "head": "diffusion",
+  "seed": 1,
+  "beta": 0.01,
+  "temperature": 1.0,
+  "single": true,
+  "steps": 4000,
+  "selected_step": 3000,
+  "validation": {
+    "energy_score": 0.03356948122382164,
+    "valid": 0.9990234375,
+    "both_modes": 0.0,
+    "endpoint": 0.008209187537431717
+  },
+  "seconds": 81.10404467582703,
+  "test": {
+    "energy_score": 0.03240819275379181,
+    "valid": 0.9990234375,
+    "both_modes": 0.0,
+    "endpoint": 0.008159353194056692
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "head": "ar",
+    "seed": 2,
+    "prefix": 1,
+    "noise": 0.03,
+    "success": 0.96875,
+    "collision": 0.03125,
+    "timeout": 0.0,
+    "path_length": 1.4049160308966924
+  },
+  {
+    "head": "ar",
+    "seed": 2,
+    "prefix": 4,
+    "noise": 0.0,
+    "success": 0.8359375,
+    "collision": 0.15625,
+    "timeout": 0.0078125,
+    "path_length": 1.1552931107383313
+  },
+  {
+    "head": "ar",
+    "seed": 2,
+    "prefix": 4,
+    "noise": 0.03,
+    "success": 0.8359375,
+    "collision": 0.1640625,
+    "timeout": 0.0,
+    "path_length": 1.3749072958516544
+  }
+]

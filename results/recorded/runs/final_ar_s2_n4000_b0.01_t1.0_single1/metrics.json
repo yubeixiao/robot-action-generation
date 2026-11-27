@@ -1,0 +1,22 @@
+{
+  "head": "ar",
+  "seed": 2,
+  "beta": 0.01,
+  "temperature": 1.0,
+  "single": true,
+  "steps": 4000,
+  "selected_step": 3000,
+  "validation": {
+    "energy_score": 0.04074535518884659,
+    "valid": 0.88037109375,
+    "both_modes": 0.0234375,
+    "endpoint": 0.03364472836256027
+  },
+  "seconds": 84.90763306617737,
+  "test": {
+    "energy_score": 0.043858978897333145,
+    "valid": 0.8759765625,
+    "both_modes": 0.0078125,
+    "endpoint": 0.038437945004432726
+  }
+}

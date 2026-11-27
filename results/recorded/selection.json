@@ -1,0 +1,98 @@
+{
+  "regression": {
+    "head": "regression",
+    "seed": 0,
+    "beta": 0.01,
+    "temperature": 1.0,
+    "single": false,
+    "steps": 2000,
+    "selected_step": 2000,
+    "validation": {
+      "energy_score": 1.0807392597198486,
+      "valid": 0.0,
+      "both_modes": 0.0,
+      "endpoint": 0.012490378692746162
+    },
+    "seconds": 27.8631751537323
+  },
+  "gmm": {
+    "head": "gmm",
+    "seed": 0,
+    "beta": 0.01,
+    "temperature": 1.0,
+    "single": false,
+    "steps": 4000,
+    "selected_step": 3000,
+    "validation": {
+      "energy_score": 0.5576126575469971,
+      "valid": 0.99951171875,
+      "both_modes": 1.0,
+      "endpoint": 0.019780244678258896
+    },
+    "seconds": 49.19997024536133
+  },
+  "cvae": {
+    "head": "cvae",
+    "seed": 0,
+    "beta": 0.5,
+    "temperature": 1.0,
+    "single": false,
+    "steps": 4000,
+    "selected_step": 4000,
+    "validation": {
+      "energy_score": 0.5453140735626221,
+      "valid": 0.9794921875,
+      "both_modes": 1.0,
+      "endpoint": 0.01012666616588831
+    },
+    "seconds": 69.28372478485107
+  },
+  "ar": {
+    "head": "ar",
+    "seed": 0,
+    "beta": 0.01,
+    "temperature": 1.0,
+    "single": false,
+    "steps": 4000,
+    "selected_step": 2000,
+    "validation": {
+      "energy_score": 0.6016003489494324,
+      "valid": 0.802734375,
+      "both_modes": 0.984375,
+      "endpoint": 0.057564932852983475
+    },
+    "seconds": 64.33799314498901
+  },
+  "diffusion": {
+    "head": "diffusion",
+    "seed": 0,
+    "beta": 0.01,
+    "temperature": 1.0,
+    "single": false,
+    "steps": 4000,
+    "selected_step": 3000,
+    "validation": {
+      "energy_score": 0.5672727823257446,
+      "valid": 0.97900390625,
+      "both_modes": 1.0,
+      "endpoint": 0.009562944993376732
+    },
+    "seconds": 80.0644748210907
+  },
+  "flow": {
+    "head": "flow",
+    "seed": 0,
+    "beta": 0.01,
+    "temperature": 1.0,
+    "single": false,
+    "steps": 4000,
+    "selected_step": 3500,
+    "validation": {
+      "energy_score": 0.5630321502685547,
+      "valid": 0.99853515625,
+      "both_modes": 1.0,
+      "endpoint": 0.012318914756178856
+    },
+    "seconds": 82.58673977851868
+  }
+}

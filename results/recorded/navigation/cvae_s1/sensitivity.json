@@ -1,0 +1,32 @@
+[
+  {
+    "head": "cvae",
+    "seed": 1,
+    "prefix": 1,
+    "noise": 0.03,
+    "success": 1.0,
+    "collision": 0.0,
+    "timeout": 0.0,
+    "path_length": 1.1228777216238472
+  },
+  {
+    "head": "cvae",
+    "seed": 1,
+    "prefix": 4,
+    "noise": 0.0,
+    "success": 0.9375,
+    "collision": 0.0625,
+    "timeout": 0.0,
+    "path_length": 0.9297354843571148
+  },
+  {
+    "head": "cvae",
+    "seed": 1,
+    "prefix": 4,
+    "noise": 0.03,
+    "success": 0.9375,
+    "collision": 0.0625,
+    "timeout": 0.0,
+    "path_length": 1.104476140407714
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "head": "flow",
+  "seed": 0,
+  "beta": 0.01,
+  "temperature": 1.0,
+  "single": false,
+  "steps": 1000,
+  "selected_step": 1000,
+  "validation": {
+    "energy_score": 0.594741702079773,
+    "valid": 0.84521484375,
+    "both_modes": 1.0,
+    "endpoint": 0.03768520429730415
+  },
+  "seconds": 21.367868185043335
+}

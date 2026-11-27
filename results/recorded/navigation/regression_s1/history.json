@@ -1,0 +1,34 @@
+[
+  {
+    "step": 1000,
+    "loss": 0.007660202216356993,
+    "success": 0.875,
+    "collision": 0.0,
+    "timeout": 0.125,
+    "path_length": 0.9616421841464293
+  },
+  {
+    "step": 2000,
+    "loss": 0.022642850875854492,
+    "success": 1.0,
+    "collision": 0.0,
+    "timeout": 0.0,
+    "path_length": 0.971943597226713
+  },
+  {
+    "step": 3000,
+    "loss": 0.022770754992961884,
+    "success": 1.0,
+    "collision": 0.0,
+    "timeout": 0.0,
+    "path_length": 0.9714186368644103
+  },
+  {
+    "step": 4000,
+    "loss": 0.02259167842566967,
+    "success": 1.0,
+    "collision": 0.0,
+    "timeout": 0.0,
+    "path_length": 0.9752504536040372
+  }
+]

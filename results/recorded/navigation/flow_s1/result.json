@@ -1,0 +1,36 @@
+{
+  "head": "flow",
+  "seed": 1,
+  "config": {
+    "head": "flow",
+    "seed": 0,
+    "beta": 0.01,
+    "temperature": 1.0,
+    "single": false,
+    "steps": 4000,
+    "selected_step": 3500,
+    "validation": {
+      "energy_score": 0.5630321502685547,
+      "valid": 0.99853515625,
+      "both_modes": 1.0,
+      "endpoint": 0.012318914756178856
+    },
+    "seconds": 82.58673977851868
+  },
+  "steps": 4000,
+  "seconds": 97.28500008583069,
+  "validation": 1.0,
+  "test_noise_0.0": {
+    "success": 1.0,
+    "collision": 0.0,
+    "timeout": 0.0,
+    "path_length": 1.037032769903138
+  },
+  "test_noise_0.01": {
+    "success": 1.0,
+    "collision": 0.0,
+    "timeout": 0.0,
+    "path_length": 1.0623071353937512
+  },
+  "selected_step": 3000
+}

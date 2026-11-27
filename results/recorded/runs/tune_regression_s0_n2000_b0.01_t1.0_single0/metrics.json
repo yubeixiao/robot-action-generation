@@ -1,0 +1,16 @@
+{
+  "head": "regression",
+  "seed": 0,
+  "beta": 0.01,
+  "temperature": 1.0,
+  "single": false,
+  "steps": 2000,
+  "selected_step": 2000,
+  "validation": {
+    "energy_score": 1.0807392597198486,
+    "valid": 0.0,
+    "both_modes": 0.0,
+    "endpoint": 0.012490378692746162
+  },
+  "seconds": 27.8631751537323
+}

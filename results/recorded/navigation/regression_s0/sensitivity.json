@@ -1,0 +1,32 @@
+[
+  {
+    "head": "regression",
+    "seed": 0,
+    "prefix": 1,
+    "noise": 0.03,
+    "success": 0.9609375,
+    "collision": 0.0390625,
+    "timeout": 0.0,
+    "path_length": 1.074992904225105
+  },
+  {
+    "head": "regression",
+    "seed": 0,
+    "prefix": 4,
+    "noise": 0.0,
+    "success": 0.6796875,
+    "collision": 0.3203125,
+    "timeout": 0.0,
+    "path_length": 0.7027445662048115
+  },
+  {
+    "head": "regression",
+    "seed": 0,
+    "prefix": 4,
+    "noise": 0.03,
+    "success": 0.578125,
+    "collision": 0.421875,
+    "timeout": 0.0,
+    "path_length": 0.8146766418651793
+  }
+]
